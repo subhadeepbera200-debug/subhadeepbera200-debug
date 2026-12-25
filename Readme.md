@@ -57,3 +57,8 @@ I have a knack for full-stack development: turning ideas into fast, clean and us
 ---
 
 ⭐ Thanks for stopping by!
+### 👾 Pac-Man
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/subhadeepbera200-debug/subhadeepbera200-debug/output/pacman-contribution-graph-dark.svg" />
+</p>
