@@ -67,3 +67,18 @@ I have a knack for full-stack development: turning ideas into fast, clean and us
 <p align="center">
   <img src="https://raw.githubusercontent.com/subhadeepbera200-debug/subhadeepbera200-debug/snake-output/github-contribution-grid-snake-dark.svg" />
 </p>
+### 🛠️ Tech Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,github,vscode" />
+</p>
+
+### 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=subhadeepbera200-debug&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=subhadeepbera200-debug&layout=compact&theme=tokyonight" />
+</p>
+
+### 🏆 GitHub Trophies
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=subhadeepbera200-debug&theme=tokyonight&no-frame=true&column=7" />
+</p>
