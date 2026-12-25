@@ -82,3 +82,10 @@ I have a knack for full-stack development: turning ideas into fast, clean and us
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=subhadeepbera200-debug&theme=tokyonight&no-frame=true&column=7" />
 </p>
+### 🚀 Featured Project
+
+## [🤖 SubhadeepAI](https://subhadeepbera200-debug.github.io/SubhadeepAI/)
+
+My personal AI chatbot, built with HTML, CSS and JavaScript.
+
+[👉 Try SubhadeepAI](https://subhadeepbera200-debug.github.io/SubhadeepAI/)
