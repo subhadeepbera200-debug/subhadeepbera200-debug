@@ -62,3 +62,8 @@ I have a knack for full-stack development: turning ideas into fast, clean and us
 <p align="center">
   <img src="https://raw.githubusercontent.com/subhadeepbera200-debug/subhadeepbera200-debug/output/pacman-contribution-graph-dark.svg" />
 </p>
+### 🐍 Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/subhadeepbera200-debug/subhadeepbera200-debug/snake-output/github-contribution-grid-snake-dark.svg" />
+</p>
